@@ -56,8 +56,6 @@ jobs:
             dependencies: &dependencies
               - mise.lock
               - mise.toml
-              - package.json
-              - pnpm-lock.yaml
             jactionlint:
               - *dependencies
               - "**/action.{yaml,yml}"
@@ -200,7 +198,7 @@ jobs:
     permissions:
       contents: read
     env:
-      MISE_ENABLE_TOOLS: pnpm
+      MISE_ENABLE_TOOLS: npm:renovate
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -210,13 +208,6 @@ jobs:
         uses: jdx/mise-action@v5.3.0
         with:
           cache_key_prefix: mise-v1-${{ github.job }}
-      - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
-        with:
-          node-version-file: package.json
-      - name: Install dependencies
-        run: pnpm install
-        shell: bash
       - name: Run test
-        run: pnpm test
+        run: renovate-config-validator --strict default.json
         shell: bash

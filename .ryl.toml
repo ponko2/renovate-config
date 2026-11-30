@@ -1,4 +1,4 @@
-exclude = [".mise/locks/", "node_modules/", "pnpm-lock.yaml"]
+exclude = [".mise/locks/"]
 
 [files]
 yaml = ["*.yaml", "*.yml", ".yamllint"]
@@ -34,7 +34,6 @@ min-spaces-from-content = 1
 [lint.rules.document-start]
 ignore = """
 .github/
-pnpm-workspace.yaml
 """
 level = "error"
 

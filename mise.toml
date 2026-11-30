@@ -8,5 +8,9 @@ editorconfig-checker = "latest"
 hk = "latest"
 jactionlint = "latest"
 oxfmt = "0.75.0"
-pnpm = "latest"
 shellcheck = "latest"
+
+[tools."npm:renovate"]
+version = "latest"
+allow_builds = ["re2"]
+trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"]
