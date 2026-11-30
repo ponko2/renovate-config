@@ -7,7 +7,7 @@
     "test": "renovate-config-validator --strict default.json"
   },
   "devDependencies": {
-    "renovate": "45.1.0"
+    "renovate": "45.1.2"
   },
   "devEngines": {
     "runtime": {
