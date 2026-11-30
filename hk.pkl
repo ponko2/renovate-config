@@ -11,7 +11,7 @@ steps {
     glob = "default.json"
     check = new CommandSpec {
       command = new Command {
-        argv = List("pnpm", "exec", "renovate-config-validator", "--strict", "{{files}}")
+        argv = List("renovate-config-validator", "--strict", "{{files}}")
       }
       effect = "read"
     }
