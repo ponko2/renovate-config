@@ -181,10 +181,10 @@ signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/rel
 repository_ids = { repository = "1404951382" }
 
 [[tools."npm:@commitlint/cli"]]
-version = "21.2.4"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.2.4", digest = "sha256:408a1cbe85ced8704318502b82acc2655826953bd43788f0c020666250b12e09" }
+version = "21.3.0"
+aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:2630f5f8705cc02b72fb14d693f2e504feebbced52c3fac6dad8d89cb6c3968e" }
 backend = "npm:@commitlint/cli"
-specifiers = ["21.2.4"]
+specifiers = ["21.3.0"]
 
 [[tools."npm:renovate"]]
 version = "45.4.0"
