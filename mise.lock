@@ -182,13 +182,13 @@ repository_ids = { repository = "1404951382" }
 
 [[tools."npm:@commitlint/cli"]]
 version = "21.3.0"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:2630f5f8705cc02b72fb14d693f2e504feebbced52c3fac6dad8d89cb6c3968e" }
+aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:dcb3eb792a5e90531e4d237e18624f6c2c2eec854c8728794f3acc71223f84b9" }
 backend = "npm:@commitlint/cli"
 specifiers = ["21.3.0"]
 
 [[tools."npm:renovate"]]
-version = "45.4.0"
-aube = { path = ".mise/locks/npm-renovate/45.4.0~026f02c4", digest = "sha256:8df9c678eb6a9d3fc2a6786f050c155d86d0f4b736847cead49211adde4931fa" }
+version = "45.15.3"
+aube = { path = ".mise/locks/npm-renovate/45.15.3~026f02c4", digest = "sha256:02e1c18e595f96d3af98150b0990c67a0dc8d4b4091ebb62259dd21e7e4727de" }
 backend = "npm:renovate"
 specifiers = ["latest"]
 
