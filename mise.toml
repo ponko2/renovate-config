@@ -2,7 +2,7 @@
 _.path = ["node_modules/.bin"]
 
 [tools]
-"aqua:owenlamont/ryl" = "latest"
+"github:owenlamont/ryl" = "latest"
 "npm:@commitlint/cli" = "21.3.0"
 arbitre = "latest"
 editorconfig-checker = "latest"
