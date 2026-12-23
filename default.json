@@ -37,6 +37,7 @@
     "automerge": true
   },
   "minimumReleaseAge": "3 days",
+  "minimumReleaseAgePackageManagerSync": true,
   "mise": {
     "lockFileMaintenance": {
       "enabled": false
